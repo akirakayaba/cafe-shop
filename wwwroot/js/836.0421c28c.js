@@ -1,0 +1,1 @@
+"use strict";(globalThis["webpackChunkcafeclient"]=globalThis["webpackChunkcafeclient"]||[]).push([[836],{9836:(e,t,c)=>{c.r(t),c.d(t,{default:()=>u});var a=c(1347);const n={class:"text-center"};function s(e,t){return(0,a.uX)(),(0,a.CE)("div",n,t[0]||(t[0]=[(0,a.Lk)("div",{class:"text-h2 q-mt-lg"},"Home",-1)]))}var l=c(2968);const r={},i=(0,l.A)(r,[["render",s]]),u=i}}]);
